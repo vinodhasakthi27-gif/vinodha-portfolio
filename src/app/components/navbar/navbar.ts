@@ -27,7 +27,7 @@ export class Navbar {
     { label: 'Education', id: 'education' },
     { label: 'Projects', id: 'projects' },
     { label: 'Services', id: 'services' },
-    { label: 'Contact Me', id: 'contact' }
+    { label: 'Contact', id: 'contact' }
   ];
 
   constructor() {
