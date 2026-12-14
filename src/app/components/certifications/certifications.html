@@ -1,0 +1,126 @@
+
+<section
+  class="certifications-section"
+  id="certifications">
+
+  <div class="section-heading">
+
+    <p class="section-label">
+      06 — LEARNING BEYOND THE CLASSROOM
+    </p>
+
+    <h2>
+      Certifications &amp; <span>Achievements</span>
+    </h2>
+
+    <div class="heading-line"></div>
+
+    <p class="section-description">
+      Milestones that reflect my commitment
+      to professional growth.
+    </p>
+
+  </div>
+
+  <!-- Certification cards -->
+
+  @if (certifications.length > 0) {
+
+    <div class="certifications-container">
+
+      @for (
+        certificate of certifications;
+        track certificate.id
+      ) {
+
+        <article class="certificate-card">
+
+          <div class="certificate-header">
+
+            <div class="certificate-icon">✦</div>
+
+            <span class="certificate-symbol">♧</span>
+
+          </div>
+
+          <p class="certificate-category">
+            {{ certificate.category }}
+          </p>
+
+          <h3>{{ certificate.title }}</h3>
+
+          <p class="organization">
+            {{ certificate.organization }}
+          </p>
+
+          @if (certificate.issuedDate) {
+
+            <p class="issued-date">
+              Issued: {{ certificate.issuedDate }}
+            </p>
+
+          }
+
+          @if (certificate.certificateUrl) {
+
+            <div class="certificate-footer">
+
+              <a
+                [href]="certificate.certificateUrl"
+                target="_blank"
+                rel="noopener noreferrer">
+
+                View Certificate ↗
+
+              </a>
+
+            </div>
+
+          }
+
+        </article>
+
+      }
+
+    </div>
+
+  }
+
+  <!-- Professional achievements -->
+
+  <div class="achievements-section">
+
+    <h3 class="achievements-heading">
+      Professional <span>Achievements</span>
+    </h3>
+
+    <div class="achievements-container">
+
+      @for (
+        achievement of achievements;
+        track achievement.id
+      ) {
+
+        <article class="achievement-card">
+
+          <div class="achievement-icon">
+            {{ achievement.icon }}
+          </div>
+
+          <div class="achievement-content">
+
+            <h4>{{ achievement.title }}</h4>
+
+            <p>{{ achievement.description }}</p>
+
+          </div>
+
+        </article>
+
+      }
+
+    </div>
+
+  </div>
+
+</section>

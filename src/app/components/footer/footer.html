@@ -1,0 +1,84 @@
+
+<footer class="footer">
+
+  <div class="footer-container">
+
+    <div class="footer-main">
+
+      <!-- Brand Section -->
+
+      <div class="footer-brand">
+
+        <a href="#home" class="footer-logo">
+          Vinodha<span>.</span>
+        </a>
+
+        <p class="footer-role">
+          Software Developer
+        </p>
+
+        <p class="footer-description">
+          Driven by curiosity, inspired by technology
+          and committed to continuous growth.
+        </p>
+
+       
+
+      </div>
+
+      <!-- Quick Links -->
+
+      <nav class="footer-navigation"
+           aria-label="Footer navigation">
+
+        <h3>Quick Links</h3>
+
+        <div class="quick-links">
+
+          @for (link of navigationLinks; track link.url) {
+
+            <a [href]="link.url">
+              {{ link.label }}
+            </a>
+
+          }
+
+        </div>
+
+      </nav>
+
+    </div>
+
+    <!-- Footer Bottom -->
+
+    <div class="footer-bottom">
+
+      <p class="copyright">
+        © {{ currentYear }} Vinodha V.
+        All rights reserved.
+      </p>
+
+      <p class="footer-credit">
+        Designed &amp; developed by
+        <span>Vinodha V.</span>
+      </p>
+
+      <button
+        type="button"
+        class="back-to-top"
+        (click)="scrollToTop()"
+        aria-label="Back to top"
+        title="Back to top">
+
+        <lucide-icon
+          [img]="ArrowUp"
+          [size]="20">
+        </lucide-icon>
+
+      </button>
+
+    </div>
+
+  </div>
+
+</footer>

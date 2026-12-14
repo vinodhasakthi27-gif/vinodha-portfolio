@@ -1,0 +1,205 @@
+<section class="about" id="about">
+
+  <!-- Section Heading -->
+
+  <div class="section-heading">
+
+    <p class="section-label">
+      01 — GET TO KNOW ME
+    </p>
+
+    <h2>About Me</h2>
+
+    <div class="heading-line"></div>
+
+  </div>
+
+  <div class="about-grid">
+
+    <!-- Left Side -->
+
+    <div class="about-left">
+
+      <!-- Java Code Editor -->
+
+      <div class="code-card">
+
+        <div class="code-header">
+
+          <div class="window-dots">
+            <span class="red"></span>
+            <span class="yellow"></span>
+            <span class="green"></span>
+          </div>
+
+          <span class="file-name">
+            Developer.java
+          </span>
+
+          <lucide-icon
+            [img]="CodeXml"
+            [size]="18">
+          </lucide-icon>
+
+        </div>
+
+        <div class="code-body">
+
+          <div class="code-line">
+            <span class="line-number">1</span>
+            <code><span class="keyword">public class</span>&nbsp;<span class="class-name">Developer</span> &#123;</code>
+          </div>
+
+          <div class="code-line">
+            <span class="line-number">2</span>
+            <code>&nbsp;</code>
+          </div>
+
+          <div class="code-line">
+            <span class="line-number">3</span>
+            <code>&nbsp;&nbsp;<span class="keyword">String</span> name = <span class="string">"Vinodha V"</span>;</code>
+          </div>
+
+          <div class="code-line">
+            <span class="line-number">4</span>
+            <code>&nbsp;&nbsp;<span class="keyword">String</span> role = <span class="string">"Developer"</span>;</code>
+          </div>
+
+          <div class="code-line">
+            <span class="line-number">5</span>
+            <code>&nbsp;</code>
+          </div>
+
+          <div class="code-line">
+            <span class="line-number">6</span>
+            <code>&nbsp;&nbsp;<span class="keyword">String</span>[] skills = &#123;</code>
+          </div>
+
+          <div class="code-line">
+            <span class="line-number">7</span>
+            <code>&nbsp;&nbsp;&nbsp;&nbsp;<span class="string">"Java", "Spring Boot",</span></code>
+          </div>
+
+          <div class="code-line">
+            <span class="line-number">8</span>
+            <code>&nbsp;&nbsp;&nbsp;&nbsp;<span class="string">"Angular", "SQL"</span></code>
+          </div>
+
+          <div class="code-line">
+            <span class="line-number">9</span>
+            <code>&nbsp;&nbsp;&#125;;</code>
+          </div>
+
+          <div class="code-line">
+            <span class="line-number">10</span>
+            <code>&nbsp;</code>
+          </div>
+
+          <div class="code-line">
+            <span class="line-number">11</span>
+            <code>&nbsp;&nbsp;<span class="keyword">boolean</span> learning = <span class="keyword">true</span>;</code>
+          </div>
+
+          <div class="code-line">
+            <span class="line-number">12</span>
+            <code>&#125;</code>
+          </div>
+
+        </div>
+
+        <div class="code-footer">
+
+          <div class="code-status">
+            <span class="status-dot"></span>
+            Always learning
+          </div>
+
+          <span>Java · UTF-8</span>
+
+        </div>
+
+      </div>
+
+      <!-- Professional and Educational Details -->
+
+      <div class="career-card">
+
+  <div class="career-icon">
+    <lucide-icon
+      [img]="BriefcaseBusiness"
+      [size]="26">
+    </lucide-icon>
+  </div>
+
+  <div class="career-info">
+    <h3>Program Analyst Trainee</h3>
+    <p>Cognizant</p>
+  </div>
+
+</div>
+    </div>
+
+    <!-- Right Side -->
+
+    <div class="about-right">
+
+      <h3 class="about-title">
+        Passionate about building meaningful solutions.
+      </h3>
+
+      <div class="about-description">
+
+        <p>
+          My journey into software development began during
+          my Electronics and Communication Engineering degree,
+          where curiosity about technology developed into a
+          passion for programming and problem-solving.
+        </p>
+
+        <p>
+          Through internships and projects, I gained hands-on
+          experience with Java, Spring Boot, REST APIs and SQL.
+          I enjoy building applications and understanding how
+          frontend, backend and databases work together.
+        </p>
+
+        <p>
+          I'm currently strengthening my full-stack development
+          skills, exploring new technologies and creating
+          practical digital solutions.
+        </p>
+
+      </div>
+
+      <!-- Professional Qualities -->
+
+      <div class="qualities-grid">
+
+        @for (quality of qualities; track quality.title) {
+
+          <article class="quality-card">
+
+            <div class="quality-icon">
+
+              <lucide-icon
+                [img]="quality.icon"
+                [size]="24">
+              </lucide-icon>
+
+            </div>
+
+            <h4>{{ quality.title }}</h4>
+
+            <p>{{ quality.description }}</p>
+
+          </article>
+
+        }
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>

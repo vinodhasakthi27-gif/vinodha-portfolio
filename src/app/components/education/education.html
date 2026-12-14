@@ -1,0 +1,88 @@
+<section class="education-section" id="education">
+
+  <!-- Section Heading -->
+
+  <div class="section-heading">
+
+    <p class="section-label">
+      04 — MY ACADEMIC JOURNEY
+    </p>
+
+    <h2>Educational Background</h2>
+
+    <div class="heading-line"></div>
+
+    <p class="section-description">
+      The foundation behind my technical journey.
+    </p>
+
+  </div>
+
+  <!-- Education Timeline -->
+
+  <div class="education-timeline">
+
+    @for (edu of educationDetails; track edu.id) {
+
+      <article class="timeline-item">
+
+        <!-- Left: Academic Year -->
+
+        <div class="timeline-date">
+
+          <span>{{ edu.duration }}</span>
+
+        </div>
+
+        <!-- Middle: Timeline -->
+
+        <div class="timeline-marker">
+
+          <span class="timeline-dot"></span>
+
+        </div>
+
+        <!-- Right: Education Details -->
+
+        <div class="education-content">
+
+          <div class="education-info">
+
+            <div class="education-level">
+
+              <lucide-icon
+                [img]="edu.icon"
+                [size]="24">
+              </lucide-icon>
+
+              <span>{{ edu.level }}</span>
+
+            </div>
+
+            <h3>{{ edu.qualification }}</h3>
+
+            <p class="institution">
+              {{ edu.institution }}
+            </p>
+
+          </div>
+
+          <!-- Academic Score -->
+
+          <div class="education-score">
+
+            <strong>{{ edu.score }}</strong>
+
+            <span>{{ edu.scoreLabel }}</span>
+
+          </div>
+
+        </div>
+
+      </article>
+
+    }
+
+  </div>
+
+</section>

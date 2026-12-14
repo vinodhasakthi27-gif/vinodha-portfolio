@@ -1,0 +1,288 @@
+/* =========================
+   SKILLS SECTION
+========================= */
+
+.skills-section {
+  padding: 40px 5% 50px;
+  background: var(--bg-primary);
+  min-height: calc(100svh - 80px);
+}
+
+/* =========================
+   SECTION HEADING
+========================= */
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-label {
+  display: inline-block;
+  color: var(--accent-highlight);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+}
+
+.section-heading h2 {
+  font-size: clamp(34px, 4vw, 48px);
+  font-weight: 750;
+  color: var(--text-primary);
+  margin-bottom: 16px;
+}
+
+.heading-line {
+  width: 65px;
+  height: 4px;
+  border-radius: 10px;
+  background: var(--gradient-primary);
+  margin: 0 auto;
+}
+
+.section-description {
+  color: var(--text-secondary);
+  font-size: 17px;
+  margin-top: 18px;
+  line-height: 1.6;
+}
+
+/* =========================
+   TWO COLUMN LAYOUT
+========================= */
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 65px;
+  row-gap: 8px;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+/* =========================
+   SKILL CATEGORY
+========================= */
+
+.skill-category {
+  padding: 25px 0 28px;
+  border-bottom: 1px solid var(--border-primary);
+  transition: border-color 0.3s ease;
+}
+
+.skill-category:hover {
+  border-color: var(--accent-highlight);
+}
+
+/* =========================
+   CATEGORY HEADING
+========================= */
+
+.category-heading {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.category-icon {
+  display: inline-flex;
+  flex-shrink: 0;
+  color: var(--accent-highlight);
+  transition: transform 0.3s ease,
+              filter 0.3s ease;
+}
+
+.category-heading h3 {
+  color: var(--text-primary);
+  font-size: 23px;
+  font-weight: 650;
+}
+
+.skill-category:hover .category-icon {
+  transform: translateY(-3px);
+  filter: drop-shadow(
+    0 0 8px rgba(163, 43, 79, 0.6)
+  );
+}
+
+/* =========================
+   SKILL NAMES
+========================= */
+
+.skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 0;
+  padding-left: 44px;
+}
+
+.skill-name {
+  display: inline-flex;
+  align-items: center;
+  color: var(--text-secondary);
+  font-size: 16px;
+  font-weight: 450;
+  line-height: 1.6;
+  transition: color 0.3s ease;
+}
+
+.skill-name:not(:last-child)::after {
+  content: "·";
+  color: var(--accent-highlight);
+  margin: 0 13px;
+  font-weight: 700;
+}
+
+.skill-name:hover {
+  color: var(--accent-secondary);
+}
+
+/* =========================
+   LEARNING NOTE
+========================= */
+
+.learning-note {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 35px;
+}
+
+.learning-note p {
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.learning-dot {
+  width: 8px;
+  height: 8px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #4ade80;
+  box-shadow: 0 0 10px rgba(74, 222, 128, 0.5);
+}
+
+/* =========================
+   TABLET RESPONSIVENESS
+========================= */
+
+@media (max-width: 1000px) {
+
+  .skills-grid {
+    column-gap: 30px;
+  }
+
+  .category-heading h3 {
+    font-size: 20px;
+  }
+
+  .skill-name {
+    font-size: 15px;
+  }
+
+}
+
+/* =========================
+   MOBILE RESPONSIVENESS
+========================= */
+
+@media (max-width: 768px) {
+
+  .skills-section {
+    padding: 35px 6% 45px;
+    min-height: auto;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+    row-gap: 0;
+  }
+
+  .section-heading {
+    margin-bottom: 20px;
+  }
+
+  .skill-category {
+    padding: 22px 0;
+  }
+
+  .section-description {
+    font-size: 15px;
+  }
+
+  .category-heading {
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+
+  .skill-list {
+    padding-left: 40px;
+  }
+
+  .learning-note {
+    margin-top: 25px;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .category-heading h3 {
+    font-size: 19px;
+  }
+
+  .skill-name {
+    font-size: 14px;
+  }
+
+  .skill-name:not(:last-child)::after {
+    margin: 0 9px;
+  }
+
+}
+
+/* =========================
+   ACCESSIBILITY
+========================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .skill-category,
+  .category-icon,
+  .skill-name {
+    transition: none;
+  }
+
+  .skill-category:hover .category-icon {
+    transform: none;
+  }
+
+}
+@media (min-width: 1001px) {
+
+  .skills-section {
+    padding-top: 25px;
+    padding-bottom: 30px;
+  }
+
+  .section-heading {
+    margin-bottom: 25px;
+  }
+
+  .skill-category {
+    padding: 20px 0 22px;
+  }
+
+  .category-heading {
+    margin-bottom: 14px;
+  }
+
+  .learning-note {
+    margin-top: 22px;
+  }
+
+}

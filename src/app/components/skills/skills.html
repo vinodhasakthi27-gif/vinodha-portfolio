@@ -1,0 +1,71 @@
+<section class="skills-section" id="skills">
+
+  <!-- Section Heading -->
+
+  <div class="section-heading">
+
+    <span class="section-label">
+      02 — MY TECHNICAL TOOLKIT
+    </span>
+
+    <h2>Technical Skills</h2>
+
+    <div class="heading-line"></div>
+
+    <p class="section-description">
+      The technologies and tools behind my work.
+    </p>
+
+  </div>
+
+  <!-- Skills Layout -->
+
+  <div class="skills-grid">
+
+    @for (category of skillCategories; track category.title) {
+
+      <article class="skill-category">
+
+        <div class="category-heading">
+
+          <lucide-icon
+            [img]="category.icon"
+            [size]="28"
+            class="category-icon">
+          </lucide-icon>
+
+          <h3>{{ category.title }}</h3>
+
+        </div>
+
+        <div class="skill-list">
+
+          @for (skill of category.skills; track skill) {
+
+            <span class="skill-name">
+              {{ skill }}
+            </span>
+
+          }
+
+        </div>
+
+      </article>
+
+    }
+
+  </div>
+
+  <!-- Learning Note -->
+
+  <div class="learning-note">
+
+    <span class="learning-dot"></span>
+
+    <p>
+      Always learning. Always improving.
+    </p>
+
+  </div>
+
+</section>

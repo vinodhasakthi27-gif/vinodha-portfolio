@@ -1,0 +1,405 @@
+<section class="contact-section" id="contact">
+
+  <div class="section-heading">
+
+    <p class="section-label">
+      07 — LET'S CONNECT
+    </p>
+
+    <h2>Get In Touch</h2>
+
+    <div class="heading-line"></div>
+
+    <p class="section-subtitle">
+      Have an idea, opportunity or project? Let's talk.
+    </p>
+
+  </div>
+
+  <div class="contact-container">
+
+    <!-- LEFT SIDE -->
+
+    <div class="contact-info">
+
+      <h3>Let's build something meaningful together.</h3>
+
+      <p class="contact-description">
+        I'm open to discussing development projects,
+        professional opportunities and collaborations.
+        Feel free to reach out.
+      </p>
+
+      <div class="contact-links">
+
+        <!-- EMAIL -->
+
+        <a
+          class="contact-item"
+          [href]="gmailUrl"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+
+          <div class="contact-icon">
+            <lucide-icon [img]="Mail" [size]="24">
+            </lucide-icon>
+          </div>
+
+          <div class="contact-details">
+            <h4>Email</h4>
+            <p>{{ email }}</p>
+          </div>
+
+          <lucide-icon
+            class="link-arrow"
+            [img]="ArrowUpRight"
+            [size]="18"
+          ></lucide-icon>
+
+        </a>
+
+        <!-- LOCATION -->
+
+        <div class="contact-item">
+
+          <div class="contact-icon">
+            <lucide-icon [img]="MapPin" [size]="24">
+            </lucide-icon>
+          </div>
+
+          <div class="contact-details">
+            <h4>Location</h4>
+            <p>India</p>
+          </div>
+
+        </div>
+
+        <!-- LINKEDIN -->
+
+        <a
+          class="contact-item"
+          [href]="linkedinUrl"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+
+          <div class="contact-icon">
+            <lucide-icon [img]="Linkedin" [size]="24">
+            </lucide-icon>
+          </div>
+
+          <div class="contact-details">
+            <h4>LinkedIn</h4>
+            <p>Connect with me</p>
+          </div>
+
+          <lucide-icon
+            class="link-arrow"
+            [img]="ArrowUpRight"
+            [size]="18"
+          ></lucide-icon>
+
+        </a>
+
+        <!-- GITHUB -->
+
+        <a
+          class="contact-item"
+          [href]="githubUrl"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+
+          <div class="contact-icon">
+            <lucide-icon [img]="Github" [size]="24">
+            </lucide-icon>
+          </div>
+
+          <div class="contact-details">
+            <h4>GitHub</h4>
+            <p>Explore my work</p>
+          </div>
+
+          <lucide-icon
+            class="link-arrow"
+            [img]="ArrowUpRight"
+            [size]="18"
+          ></lucide-icon>
+
+        </a>
+
+      </div>
+
+    </div>
+
+    <!-- RIGHT SIDE -->
+
+    <div class="contact-form-card">
+
+      <h3>Send me a message</h3>
+
+      <p class="form-description">
+        Tell me about your requirements.
+      </p>
+
+      <form
+        [formGroup]="contactForm"
+        (ngSubmit)="onSubmit()"
+        novalidate
+      >
+
+        <fieldset [disabled]="isSubmitting()">
+
+          <div class="form-row">
+
+            <!-- NAME -->
+
+            <div class="form-group">
+
+              <label for="name">Name *</label>
+
+              <input
+                id="name"
+                type="text"
+                formControlName="name"
+                placeholder="Enter your name"
+                autocomplete="name"
+                [class.invalid]="
+                  controls.name.touched &&
+                  controls.name.invalid
+                "
+                [attr.aria-invalid]="
+                  controls.name.touched &&
+                  controls.name.invalid
+                "
+                aria-describedby="name-error"
+              />
+
+              <div class="error-space" id="name-error">
+
+                @if (controls.name.touched &&
+                     controls.name.invalid) {
+
+                  @if (controls.name.hasError('required')) {
+                    Name is required.
+                  } @else {
+                    Enter at least 2 characters.
+                  }
+
+                }
+
+              </div>
+
+            </div>
+
+            <!-- EMAIL -->
+
+            <div class="form-group">
+
+              <label for="email">Email Address *</label>
+
+              <input
+                id="email"
+                type="email"
+                formControlName="email"
+                placeholder="Enter your email"
+                autocomplete="email"
+                [class.invalid]="
+                  controls.email.touched &&
+                  controls.email.invalid
+                "
+                [attr.aria-invalid]="
+                  controls.email.touched &&
+                  controls.email.invalid
+                "
+                aria-describedby="email-error"
+              />
+
+              <div class="error-space" id="email-error">
+
+                @if (controls.email.touched &&
+                     controls.email.invalid) {
+
+                  @if (controls.email.hasError('required')) {
+                    Email is required.
+                  } @else {
+                    Enter a valid email address.
+                  }
+
+                }
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <!-- SUBJECT -->
+
+          <div class="form-group">
+
+            <label for="subject">Subject *</label>
+
+            <input
+              id="subject"
+              type="text"
+              formControlName="subject"
+              placeholder="Project inquiry"
+              [class.invalid]="
+                controls.subject.touched &&
+                controls.subject.invalid
+              "
+              [attr.aria-invalid]="
+                controls.subject.touched &&
+                controls.subject.invalid
+              "
+              aria-describedby="subject-error"
+            />
+
+            <div class="error-space" id="subject-error">
+
+              @if (controls.subject.touched &&
+                   controls.subject.invalid) {
+
+                @if (controls.subject.hasError('required')) {
+                  Subject is required.
+                } @else {
+                  Enter at least 3 characters.
+                }
+
+              }
+
+            </div>
+
+          </div>
+
+          <!-- MESSAGE -->
+
+          <div class="form-group">
+
+            <label for="message">Message *</label>
+
+            <textarea
+              id="message"
+              formControlName="message"
+              placeholder="Tell me about your project..."
+              maxlength="2000"
+              [class.invalid]="
+                controls.message.touched &&
+                controls.message.invalid
+              "
+              [attr.aria-invalid]="
+                controls.message.touched &&
+                controls.message.invalid
+              "
+              aria-describedby="message-error"
+            ></textarea>
+
+            <div class="message-meta">
+
+              <div class="error-space" id="message-error">
+
+                @if (controls.message.touched &&
+                     controls.message.invalid) {
+
+                  @if (controls.message.hasError('required')) {
+                    Message is required.
+                  } @else {
+                    Enter at least 10 characters.
+                  }
+
+                }
+
+              </div>
+
+              <span class="character-count">
+                {{ controls.message.value.length }}/2000
+              </span>
+
+            </div>
+
+          </div>
+
+          <!-- SUBMIT BUTTON -->
+
+          <button
+            type="submit"
+            class="submit-button"
+            [disabled]="isSubmitting()"
+          >
+
+            @if (isSubmitting()) {
+
+              <span class="loading-spinner"></span>
+              Sending...
+
+            } @else {
+
+              Send
+
+            }
+
+          </button>
+
+        </fieldset>
+
+        <p class="form-note">
+          Your message will be sent directly to my inbox.
+        </p>
+
+      </form>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- TOAST NOTIFICATION -->
+
+@if (toast(); as notification) {
+
+  <div
+    class="toast-notification"
+    [class.success-toast]="notification.type === 'success'"
+    [class.error-toast]="notification.type === 'error'"
+    role="status"
+    aria-live="polite"
+  >
+
+    <div class="toast-icon">
+
+      <lucide-icon
+        [img]="notification.type === 'success'
+          ? CircleCheck : CircleAlert"
+        [size]="26"
+      ></lucide-icon>
+
+    </div>
+
+    <div class="toast-content">
+
+      <h4>{{ notification.title }}</h4>
+
+      <p>{{ notification.message }}</p>
+
+    </div>
+
+    <button
+      type="button"
+      class="toast-close"
+      aria-label="Close notification"
+      (click)="closeToast()"
+    >
+
+      <lucide-icon [img]="X" [size]="18">
+      </lucide-icon>
+
+    </button>
+
+    <div class="toast-progress"></div>
+
+  </div>
+
+}

@@ -1,0 +1,744 @@
+
+.about {
+  padding: 65px 8%;
+  background: var(--bg-secondary);
+}
+
+/* Section heading */
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-label {
+  color: var(--accent-highlight);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+}
+
+.section-heading h2 {
+  color: var(--text-primary);
+  font-size: clamp(32px, 4vw, 46px);
+  font-weight: 800;
+}
+
+.heading-line {
+  width: 65px;
+  height: 4px;
+  margin: 16px auto 0;
+  border-radius: 5px;
+  background: var(--gradient-primary);
+}
+
+/* Main layout */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr)
+                         minmax(0, 1.1fr);
+  align-items: center;
+  gap: 55px;
+  max-width: 1350px;
+  margin: 0 auto;
+}
+
+.about-left {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Code editor */
+
+.code-card {
+  background: var(--bg-deep);
+  border: 1px solid var(--border-primary);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  transition: all 0.3s ease;
+}
+
+.code-card:hover {
+  border-color: var(--border-hover);
+  box-shadow: var(--shadow-glow);
+}
+
+/* Editor header */
+
+.code-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 15px 20px;
+  background: var(--bg-card);
+  border-bottom: 1px solid var(--border-primary);
+  color: var(--text-muted);
+}
+
+.window-controls {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.red {
+  background: #EF6464;
+}
+
+.yellow {
+  background: #E5B94D;
+}
+
+.green {
+  background: #55B97A;
+}
+
+.file-name {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+
+.file-name i {
+  color: var(--accent-highlight);
+  font-size: 22px;
+}
+
+/* Editor content */
+
+.code-body {
+  padding: 22px 18px;
+  overflow-x: auto;
+}
+
+.code-line {
+  display: flex;
+  align-items: baseline;
+  gap: 18px;
+  min-height: 27px;
+  font-family: Consolas, 'Courier New', monospace;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.line-number {
+  width: 23px;
+  flex-shrink: 0;
+  text-align: right;
+  color: var(--text-muted);
+  user-select: none;
+}
+
+.code-line code {
+  color: var(--text-primary);
+  font-family: inherit;
+  font-size: inherit;
+  white-space: pre;
+}
+
+.keyword {
+  color: var(--accent-secondary);
+}
+
+.class-name {
+  color: #E5B97B;
+}
+
+.string {
+  color: #8FC9A3;
+}
+
+.boolean {
+  color: #E6A17B;
+}
+
+/* Editor footer */
+
+.code-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 11px 18px;
+  background: var(--bg-card);
+  border-top: 1px solid var(--border-primary);
+  color: var(--text-muted);
+  font-size: 11px;
+}
+
+.editor-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.status-dot {
+  width: 7px;
+  height: 7px;
+  background: #4ADE80;
+  border-radius: 50%;
+  box-shadow: 0 0 8px rgba(74, 222, 128, 0.5);
+}
+
+/* Career card */
+
+.career-card {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 22px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-primary);
+  border-radius: 13px;
+  transition: all 0.3s ease;
+}
+
+.career-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 54px;
+  height: 54px;
+  flex-shrink: 0;
+  background: var(--accent-soft);
+  color: var(--accent-highlight);
+  border-radius: 12px;
+}
+
+.career-card h3 {
+  color: var(--text-primary);
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.career-card p {
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.career-card:hover {
+  border-color: var(--border-hover);
+  box-shadow: var(--shadow-glow);
+  transform: translateY(-3px);
+}
+
+/* About description */
+
+.about-title {
+  color: var(--text-primary);
+  font-size: clamp(22px, 2.4vw, 29px);
+  font-weight: 700;
+  line-height: 1.4;
+  margin-bottom: 18px;
+}
+
+.about-title span {
+  color: var(--accent-highlight);
+}
+
+.about-description p {
+  color: var(--text-secondary);
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 16px;
+}
+
+/* Professional qualities */
+
+.qualities-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.quality-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-primary);
+  border-radius: 12px;
+  padding: 20px;
+  transition: all 0.3s ease;
+}
+
+.quality-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  background: var(--accent-soft);
+  color: var(--accent-highlight);
+  border-radius: 10px;
+  margin-bottom: 12px;
+  transition: all 0.3s ease;
+}
+
+.quality-card h4 {
+  color: var(--text-primary);
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 7px;
+}
+
+.quality-card p {
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.quality-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--border-hover);
+  box-shadow: var(--shadow-hover);
+}
+
+.quality-card:hover .quality-icon {
+  background: var(--accent-primary);
+  color: var(--text-primary);
+}
+
+/* Tablet responsive design */
+
+@media (max-width: 1000px) {
+
+  .about {
+    padding: 60px 8%;
+  }
+
+  .about-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 35px;
+  }
+
+  .about-left {
+    max-width: 650px;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+}
+
+/* Mobile responsive design */
+
+@media (max-width: 480px) {
+
+  .about {
+    padding: 45px 6%;
+  }
+
+  .section-heading {
+    margin-bottom: 30px;
+  }
+
+  .section-label {
+    font-size: 11px;
+    letter-spacing: 2px;
+  }
+
+  .code-header {
+    padding: 12px;
+  }
+
+  .code-body {
+    padding: 15px 10px;
+  }
+
+  .code-line {
+    font-size: 11px;
+    gap: 10px;
+    min-height: 24px;
+  }
+
+  .line-number {
+    width: 18px;
+  }
+
+  .career-card {
+    padding: 16px;
+    gap: 12px;
+  }
+
+  .career-card h3 {
+    font-size: 15px;
+  }
+
+  .qualities-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .quality-card {
+    padding: 18px;
+  }
+
+  .about-description p {
+    font-size: 14px;
+  }
+
+}
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .code-card,
+  .career-card,
+  .quality-card,
+  .quality-icon {
+    transition: none;
+  }
+
+  .career-card:hover,
+  .quality-card:hover {
+    transform: none;
+  }
+
+}
+/* Final About Me layout refinement */
+
+@media (min-width: 1001px) {
+
+  .about {
+    padding: 35px 8% 40px;
+  }
+
+  .section-heading {
+    margin-bottom: 28px;
+  }
+
+  .section-label {
+    margin-bottom: 8px;
+  }
+
+  .heading-line {
+    margin-top: 12px;
+  }
+
+  .about-grid {
+    gap: 45px;
+    align-items: start;
+  }
+
+  .about-left {
+    gap: 16px;
+  }
+
+  .code-header {
+    padding: 12px 18px;
+  }
+
+  .code-body {
+    padding: 16px;
+  }
+
+  .code-line {
+    min-height: 23px;
+    line-height: 1.6;
+  }
+
+  .code-footer {
+    padding: 9px 16px;
+  }
+
+  .career-card {
+    padding: 16px 20px;
+  }
+
+  .career-icon {
+    width: 46px;
+    height: 46px;
+  }
+
+  .about-title {
+    font-size: 26px;
+    margin-bottom: 14px;
+  }
+
+  .about-description p {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 12px;
+  }
+
+  .qualities-grid {
+    margin-top: 18px;
+    gap: 14px;
+  }
+
+  .quality-card {
+    padding: 15px;
+  }
+
+  .quality-icon {
+    width: 36px;
+    height: 36px;
+    margin-bottom: 8px;
+  }
+
+  .quality-card h4 {
+    margin-bottom: 5px;
+  }
+
+  .quality-card p {
+    font-size: 12px;
+  }
+}
+/* Compact horizontal quality cards */
+
+.quality-card {
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr);
+  column-gap: 14px;
+  row-gap: 5px;
+  align-items: center;
+  padding: 16px;
+}
+
+.quality-icon {
+  grid-column: 1;
+  grid-row: 1 / 3;
+  width: 42px;
+  height: 42px;
+  margin-bottom: 0;
+}
+
+.quality-card h4 {
+  grid-column: 2;
+  margin-bottom: 0;
+}
+
+.quality-card p {
+  grid-column: 2;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* Desktop spacing refinement */
+
+@media (min-width: 1001px) {
+  .about {
+    padding: 25px 8% 30px;
+  }
+
+  .section-heading {
+    margin-bottom: 22px;
+  }
+
+  .code-line {
+    min-height: 21px;
+  }
+
+  .code-body {
+    padding: 12px 16px;
+  }
+
+  .about-description p {
+    margin-bottom: 10px;
+  }
+
+  .qualities-grid {
+    margin-top: 14px;
+    gap: 12px;
+  }
+}
+/* Wider desktop layout and improved readability */
+
+@media (min-width: 1200px) {
+
+  .about {
+    padding: 25px 5% 35px;
+  }
+
+  .about-grid {
+    max-width: 1600px;
+    grid-template-columns: minmax(0, 0.85fr)
+                           minmax(0, 1.15fr);
+    gap: 45px;
+  }
+
+  /* About introduction */
+
+  .about-title {
+    font-size: 28px;
+    margin-bottom: 16px;
+  }
+
+  .about-description p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 12px;
+  }
+
+  /* Java code editor */
+
+  .code-line {
+    font-size: 14px;
+    min-height: 22px;
+  }
+
+  .file-name {
+    font-size: 14px;
+  }
+
+  .code-footer {
+    font-size: 12px;
+  }
+
+  /* Professional role */
+
+  .career-card h3 {
+    font-size: 19px;
+  }
+
+  .career-card p {
+    font-size: 15px;
+  }
+
+  /* Professional qualities */
+
+  .qualities-grid {
+    gap: 14px;
+    margin-top: 18px;
+  }
+
+  .quality-card {
+    padding: 16px;
+    column-gap: 14px;
+  }
+
+  .quality-card h4 {
+    font-size: 17px;
+  }
+
+  .quality-card p {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .quality-icon {
+    width: 42px;
+    height: 42px;
+  }
+}
+/* Final quality card alignment */
+
+.quality-card {
+  grid-template-rows: auto 1fr;
+  align-items: start;
+}
+
+.quality-icon {
+  align-self: center;
+}
+
+.quality-card h4 {
+  line-height: 1.4;
+}
+
+.quality-card p {
+  align-self: start;
+}
+
+/* Final desktop spacing */
+
+@media (min-width: 1200px) {
+
+  .about-description p {
+    line-height: 1.65;
+    margin-bottom: 14px;
+  }
+
+  .quality-card {
+    padding: 15px;
+    min-height: 90px;
+  }
+
+  .qualities-grid {
+    margin-top: 16px;
+  }
+}
+/* Final About Me spacing adjustment */
+
+@media (min-width: 1200px) {
+
+  .about {
+    padding-top: 10px;
+    padding-bottom: 25px;
+  }
+
+  .section-heading {
+    margin-bottom: 16px;
+  }
+
+  .section-label {
+    margin-bottom: 5px;
+  }
+
+  .heading-line {
+    margin-top: 8px;
+  }
+
+}
+/* Code editor window dots */
+
+.window-dots {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.window-dots span {
+  display: block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.window-dots .red {
+  background: #ff5f57;
+}
+
+.window-dots .yellow {
+  background: #febc2e;
+}
+
+.window-dots .green {
+  background: #28c840;
+}
+
+/* Learning status indicator */
+
+.code-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.status-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background: #4ade80;
+  border-radius: 50%;
+  box-shadow: 0 0 8px rgba(74, 222, 128, 0.4);
+}
+/* Full viewport height for desktop screens */
+
+@media (min-width: 1200px) {
+  .about {
+    min-height: calc(100vh - 76px);
+  }
+}

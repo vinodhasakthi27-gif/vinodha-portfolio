@@ -1,0 +1,58 @@
+
+<nav class="navbar" aria-label="Main navigation">
+
+  <a
+    href="#home"
+    class="logo"
+    (click)="closeMenu()"
+  >
+    Vinodha<span>.</span>
+  </a>
+
+  <!-- Mobile menu button -->
+
+  <button
+    type="button"
+    class="menu-toggle"
+    (click)="toggleMenu()"
+    [class.open]="menuOpen()"
+    [attr.aria-expanded]="menuOpen()"
+    [attr.aria-label]="
+      menuOpen() ? 'Close menu' : 'Open menu'
+    "
+    aria-controls="navigation-links"
+  >
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <!-- Navigation links -->
+
+  <div
+    class="nav-links"
+    id="navigation-links"
+    [class.open]="menuOpen()"
+  >
+
+    @for (link of navigationLinks; track link.id) {
+
+      <a
+        [href]="'#' + link.id"
+        [class.active]="activeSection() === link.id"
+        [class.contact-btn]="link.id === 'contact'"
+        [attr.aria-current]="
+          activeSection() === link.id
+            ? 'location'
+            : null
+        "
+        (click)="closeMenu()"
+      >
+        {{ link.label }}
+      </a>
+
+    }
+
+  </div>
+
+</nav>

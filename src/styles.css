@@ -1,1 +1,93 @@
-/* You can add global styles to this file, and also import other style files */
+@import 'devicon/devicon.min.css';
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+:root {
+
+  /* Background colours */
+  --bg-primary: #101010;
+  --bg-secondary: #151315;
+  --bg-card: #191719;
+  --bg-deep: #090909;
+
+  /* Wine red accents */
+  --accent-primary: #800D30;
+  --accent-hover: #A32B4F;
+  --accent-highlight: #C65370;
+  --accent-secondary: #D78A9E;
+  --accent-soft: #35131F;
+
+  /* Text colours */
+  --text-primary: #F5F5F5;
+  --text-secondary: #B5B5B5;
+  --text-muted: #969696;
+
+  /* Borders */
+  --border-primary: #3C2830;
+  --border-hover: #A32B4F;
+
+  /* Shadows */
+  --shadow-card: 0 8px 24px rgba(0, 0, 0, 0.3);
+  --shadow-glow: 0 0 30px rgba(128, 13, 48, 0.3);
+  --shadow-hover: 0 8px 25px rgba(128, 13, 48, 0.35);
+
+  /* Gradient */
+  --gradient-primary: linear-gradient(
+    135deg,
+    #A32B4F,
+    #800D30
+  );
+
+}
+
+/* Global reset */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+::selection {
+  background: var(--accent-primary);
+  color: var(--text-primary);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Hide scrollbar only on mobile devices */
+
+@media (max-width: 600px) {
+
+  html,
+  body {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  html::-webkit-scrollbar,
+  body::-webkit-scrollbar {
+    display: none;
+  }
+
+}

@@ -1,0 +1,263 @@
+
+.certifications-section {
+  padding: 100px 8%;
+  background: #0b1120;
+  border-top: 1px solid #263449;
+}
+
+/* Section heading */
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.section-label {
+  color: #a78bfa;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+}
+
+.section-heading h2 {
+  font-size: clamp(30px, 4vw, 48px);
+  color: #f8fafc;
+}
+
+.section-heading h2 span {
+  color: #a78bfa;
+}
+
+.heading-line {
+  width: 60px;
+  height: 4px;
+  background: linear-gradient(
+    90deg,
+    #8b5cf6,
+    #38bdf8
+  );
+  border-radius: 10px;
+  margin: 18px auto;
+}
+
+.section-description {
+  color: #94a3b8;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* Certification grid */
+
+.certifications-container {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(min(100%, 280px), 1fr)
+  );
+  gap: 25px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Certificate card */
+
+.certificate-card {
+  display: flex;
+  flex-direction: column;
+  padding: 30px;
+  background: #111b2e;
+  border: 1px solid #263449;
+  border-radius: 16px;
+  transition: 0.35s ease;
+}
+
+.certificate-card:hover {
+  transform: translateY(-7px);
+  border-color: #a78bfa;
+  box-shadow:
+    0 10px 35px rgba(139, 92, 246, 0.15);
+}
+
+/* Certificate icons */
+
+.certificate-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.certificate-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  background: rgba(139, 92, 246, 0.12);
+  border: 1px solid rgba(167, 139, 250, 0.2);
+  border-radius: 14px;
+  color: #a78bfa;
+  font-size: 32px;
+}
+
+.certificate-symbol {
+  color: #64748b;
+  font-size: 30px;
+}
+
+/* Certificate information */
+
+.certificate-category {
+  color: #a78bfa;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.certificate-card h3 {
+  color: #f8fafc;
+  font-size: 21px;
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+.organization {
+  color: #38bdf8;
+  font-size: 15px;
+  margin-bottom: 12px;
+}
+
+.issued-date {
+  color: #94a3b8;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+/* View certificate link */
+
+.certificate-footer {
+  margin-top: auto;
+  padding-top: 20px;
+  border-top: 1px solid #263449;
+}
+
+.certificate-footer a {
+  color: #a78bfa;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.certificate-footer a:hover {
+  color: #38bdf8;
+}
+
+.certificate-footer a:focus-visible {
+  outline: 2px solid #38bdf8;
+  outline-offset: 5px;
+}
+
+/* Achievements section */
+
+.achievements-section {
+  max-width: 1100px;
+  margin: 65px auto 0;
+}
+
+.achievements-heading {
+  color: #f8fafc;
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 35px;
+}
+
+.achievements-heading span {
+  color: #a78bfa;
+}
+
+.achievements-container {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(min(100%, 300px), 1fr)
+  );
+  gap: 20px;
+}
+
+/* Achievement card */
+
+.achievement-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  background: #111b2e;
+  border: 1px solid #263449;
+  border-radius: 12px;
+  padding: 25px;
+  transition: 0.3s ease;
+}
+
+.achievement-card:hover {
+  border-color: #a78bfa;
+  transform: translateY(-4px);
+}
+
+.achievement-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  flex-shrink: 0;
+  font-size: 25px;
+  background: rgba(139, 92, 246, 0.1);
+  border-radius: 12px;
+}
+
+.achievement-content h4 {
+  color: #f8fafc;
+  font-size: 17px;
+  margin-bottom: 10px;
+}
+
+.achievement-content p {
+  color: #94a3b8;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* Responsive design */
+
+@media (max-width: 650px) {
+  .certifications-section {
+    padding: 65px 6%;
+  }
+
+  .certificate-card {
+    padding: 24px;
+  }
+
+  .achievements-heading {
+    font-size: 24px;
+  }
+
+  .achievement-card {
+    padding: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .certificate-card,
+  .achievement-card {
+    transition: none;
+  }
+
+  .certificate-card:hover,
+  .achievement-card:hover {
+    transform: none;
+  }
+}

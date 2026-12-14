@@ -1,0 +1,124 @@
+
+<section class="experience-section" id="experience">
+
+  <div class="section-heading">
+    <p class="section-label">
+      03 — MY PROFESSIONAL JOURNEY
+    </p>
+
+    <h2>Work Experience</h2>
+
+    <div class="heading-line"></div>
+
+    <p class="section-description">
+      Learning, growing and building through experience.
+    </p>
+  </div>
+
+  <div class="experience-timeline">
+
+    @for (experience of experiences; track experience.id) {
+
+      <article class="timeline-item">
+
+        <!-- Left side: Duration -->
+
+        <div class="timeline-date">
+
+          <div class="duration">
+            <lucide-icon
+              [img]="CalendarIcon">
+            </lucide-icon>
+
+            <span>{{ experience.duration }}</span>
+          </div>
+
+          @if (experience.current) {
+            <div class="current-status">
+              <span class="status-dot"></span>
+              Current Role
+            </div>
+          }
+
+        </div>
+
+        <!-- Timeline indicator -->
+
+        <div class="timeline-marker">
+          <span
+            class="timeline-dot"
+            [class.active]="experience.current">
+          </span>
+        </div>
+
+        <!-- Right side: Experience details -->
+
+        <div class="experience-content">
+
+          <h3>{{ experience.role }}</h3>
+
+          <div class="company-name">
+            <lucide-icon
+              [img]="BuildingIcon">
+            </lucide-icon>
+
+            <span>{{ experience.company }}</span>
+          </div>
+
+          <div class="experience-meta">
+
+            @if (experience.location) {
+              <span>
+                <lucide-icon
+                  [img]="LocationIcon">
+                </lucide-icon>
+
+                {{ experience.location }}
+              </span>
+            }
+
+            <span>
+              <lucide-icon
+                [img]="BriefcaseIcon">
+              </lucide-icon>
+
+              {{ experience.type }}
+            </span>
+
+          </div>
+
+          <ul class="responsibilities">
+
+            @for (item of experience.responsibilities; track item) {
+              <li>{{ item }}</li>
+            }
+
+          </ul>
+
+          <div class="technologies">
+
+            @for (
+              technology of experience.technologies;
+              track technology;
+              let last = $last
+            ) {
+
+              <span>{{ technology }}</span>
+
+              @if (!last) {
+                <span class="separator">·</span>
+              }
+
+            }
+
+          </div>
+
+        </div>
+
+      </article>
+
+    }
+
+  </div>
+
+</section>

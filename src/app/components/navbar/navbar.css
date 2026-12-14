@@ -1,0 +1,205 @@
+
+/* Sticky navbar component */
+
+:host {
+  display: block;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Navbar */
+
+.navbar {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 76px;
+  padding: 12px 5%;
+  gap: 25px;
+  background: var(--bg-primary);
+  border-bottom: 1px solid var(--border-primary);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* Logo */
+
+.logo {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--text-primary);
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.logo span {
+  color: var(--accent-highlight);
+}
+
+/* Navigation links */
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.nav-links a {
+  position: relative;
+  color: var(--text-secondary);
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--accent-highlight);
+}
+
+/* Animated underline */
+
+.nav-links a:not(.contact-btn)::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  border-radius: 3px;
+  background: var(--accent-highlight);
+  transition: width 0.3s ease;
+}
+
+.nav-links a:not(.contact-btn):hover::after,
+.nav-links a:not(.contact-btn).active::after {
+  width: 100%;
+}
+
+/* Contact button */
+
+
+
+/* Hamburger menu */
+
+.menu-toggle {
+  display: none;
+  width: 42px;
+  height: 42px;
+  padding: 9px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-primary);
+  border-radius: 8px;
+  cursor: pointer;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+}
+
+.menu-toggle span {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background: var(--accent-highlight);
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+/* Hamburger to X animation */
+
+.menu-toggle.open span:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.menu-toggle.open span:nth-child(2) {
+  opacity: 0;
+}
+
+.menu-toggle.open span:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+/* Keyboard accessibility */
+
+.navbar a:focus-visible,
+.menu-toggle:focus-visible {
+  outline: 2px solid var(--accent-secondary);
+  outline-offset: 5px;
+}
+
+/* Mobile and tablet navigation */
+
+@media (max-width: 1150px) {
+
+  .menu-toggle {
+    display: flex;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    padding: 20px 6%;
+    background: var(--bg-primary);
+    border-bottom: 1px solid var(--border-primary);
+    box-shadow: var(--shadow-card);
+    max-height: calc(100dvh - 76px);
+    overflow-y: auto;
+  }
+
+  .nav-links.open {
+    display: flex;
+    animation: menuSlide 0.25s ease;
+  }
+
+  .nav-links a {
+    padding: 12px 15px;
+    border-radius: 7px;
+  }
+
+  .nav-links a:not(.contact-btn):hover,
+  .nav-links a:not(.contact-btn).active {
+    background: var(--accent-soft);
+  }
+
+  .nav-links a:not(.contact-btn)::after {
+    display: none;
+  }
+
+  .nav-links .contact-btn {
+    text-align: center;
+    margin-top: 8px;
+  }
+}
+
+/* Menu animation */
+
+@keyframes menuSlide {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nav-links,
+  .nav-links a,
+  .nav-links a::after,
+  .menu-toggle span {
+    animation: none;
+    transition: none;
+  }
+}

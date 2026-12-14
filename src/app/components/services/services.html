@@ -1,0 +1,103 @@
+<section class="services-section" id="services">
+
+  <!-- SECTION HEADING -->
+
+  <div class="section-heading">
+
+    <p class="section-label">
+      06 — WHAT I CAN DO FOR YOU
+    </p>
+
+    <h2>My Services</h2>
+
+    <div class="heading-line"></div>
+
+    <p class="section-description">
+      Helping turn your ideas into functional digital solutions.
+    </p>
+
+  </div>
+
+
+  <!-- SERVICES GRID -->
+
+  <div class="services-container">
+
+    @for (service of services; track service.id) {
+
+      <article class="service-item">
+
+        <div class="service-header">
+
+          <div class="service-icon">
+
+            <lucide-icon
+              [img]="service.icon"
+              [size]="27">
+            </lucide-icon>
+
+          </div>
+
+          <h3>{{ service.title }}</h3>
+
+          <span class="service-number">
+            {{ service.id.toString().padStart(2, '0') }}
+          </span>
+
+        </div>
+
+
+        <!-- DESCRIPTION -->
+
+        <p class="service-description">
+          {{ service.description }}
+        </p>
+
+
+        <!-- INLINE FEATURES -->
+
+        <ul class="service-features">
+
+          @for (feature of service.features; track feature) {
+
+            <li>{{ feature }}</li>
+
+          }
+
+        </ul>
+
+      </article>
+
+    }
+
+  </div>
+
+
+  <!-- CONTACT BANNER -->
+
+  <div class="services-cta">
+
+    <div class="cta-content">
+
+      <h3>Have a project in mind?</h3>
+
+      <p class="cta-description">
+        Let's bring your ideas to life.
+      </p>
+
+    </div>
+
+    <a href="#contact" class="cta-button">
+
+      Let's Work Together
+
+      <lucide-icon
+        [img]="ArrowUpRight"
+        [size]="19">
+      </lucide-icon>
+
+    </a>
+
+  </div>
+
+</section>

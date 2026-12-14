@@ -1,0 +1,192 @@
+
+<section class="hero" id="home">
+
+  <div class="hero-content">
+
+    <div class="status">
+      <span class="status-dot"></span>
+      Passionate about technology
+    </div>
+
+    <p class="greeting">HI, I'M</p>
+
+    <h1>Vinodha <span>V</span></h1>
+
+    <h2>Software Developer</h2>
+
+<p class="specialization">
+  Java · Spring Boot · Web Development
+</p>
+
+<div class="professional-role">
+  <lucide-icon
+    [img]="BriefcaseBusiness"
+    [size]="19">
+  </lucide-icon>
+
+  <span>
+    Program Analyst Trainee at
+    <strong>Cognizant</strong>
+  </span>
+</div>
+
+<p class="description">
+  I build responsive websites and reliable backend
+  applications with a focus on clean code, practical
+  solutions and continuous learning.
+</p>
+
+    <div class="hero-buttons">
+
+      <a href="#projects" class="primary-btn">
+        Explore My Work
+
+        <lucide-icon
+          [img]="ArrowUpRight"
+          [size]="18">
+        </lucide-icon>
+
+      </a>
+
+      <a
+        href="Images/Vinodha_V_Resume.pdf"
+        download="Vinodha_V_Resume.pdf"
+        class="secondary-btn">
+
+        Download CV
+
+        <lucide-icon
+          [img]="Download"
+          [size]="18">
+        </lucide-icon>
+
+      </a>
+
+    </div>
+
+    <!-- Social media links -->
+
+    <!-- Social media links -->
+
+<div class="hero-socials">
+
+  <span class="connect-label">
+    Connect with me
+  </span>
+
+  @if (githubUrl) {
+    <a
+      [href]="githubUrl"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="GitHub"
+      title="GitHub">
+
+      <lucide-icon
+        [img]="Github"
+        [size]="21">
+      </lucide-icon>
+
+    </a>
+  }
+
+  @if (linkedinUrl) {
+    <a
+      [href]="linkedinUrl"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="LinkedIn"
+      title="LinkedIn">
+
+      <lucide-icon
+        [img]="Linkedin"
+        [size]="21">
+      </lucide-icon>
+
+    </a>
+  }
+
+  <a
+    [href]="'https://mail.google.com/mail/?view=cm&fs=1&to=' + email"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Email"
+    title="Email">
+
+    <lucide-icon
+      [img]="Mail"
+      [size]="21">
+    </lucide-icon>
+
+  </a>
+
+</div>
+
+  </div>
+
+  <!-- Profile image -->
+
+  <div class="hero-image">
+
+    <div class="image-ring">
+
+      <img
+        src="Images/Profile.png"
+        alt="Portrait of Vinodha V"
+        class="profile-image">
+
+    </div>
+
+   <div class="floating-tag java-tag">
+  <i class="devicon-java-plain"
+     aria-hidden="true"></i>
+  <span>Java</span>
+</div>
+
+<div class="floating-tag angular-tag">
+  <i class="devicon-angularjs-plain"
+     aria-hidden="true"></i>
+  <span>Angular</span>
+</div>
+
+<div class="floating-tag spring-tag">
+  <lucide-icon
+    [img]="Leaf"
+    [size]="23"
+    aria-hidden="true">
+  </lucide-icon>
+  <span>Spring Boot</span>
+</div>
+
+<div class="floating-tag sql-tag">
+  <lucide-icon
+    [img]="Database"
+    [size]="23"
+    aria-hidden="true">
+  </lucide-icon>
+  <span>SQL</span>
+</div>
+
+  </div>
+
+  <a
+  href="#about"
+  class="scroll-indicator"
+  aria-label="Scroll to About Me">
+
+  <div class="mouse-outline">
+    <span class="mouse-wheel"></span>
+  </div>
+
+  <span class="scroll-text">
+    Scroll to explore
+  </span>
+
+  <lucide-icon
+    [img]="ChevronDown"
+    [size]="17">
+  </lucide-icon>
+
+</a>
+
+</section>
