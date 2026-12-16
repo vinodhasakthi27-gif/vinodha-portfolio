@@ -27,6 +27,33 @@ A personal portfolio website built using Angular 20 to showcase my technical ski
 
 The website features a modern matte-black and wine-red theme, responsive layouts and interactive components.
 
+## 🖥️ Website Preview
+
+### Home Page
+
+<img src="screenshots/home.png" alt="Portfolio Home Page" width="100%"/>
+
+### About Me
+
+<img src="screenshots/about.png" alt="About Me Section" width="100%"/>
+
+### Technical Skills
+
+<img src="screenshots/skills.png" alt="Technical Skills Section" width="100%"/>
+
+### Featured Projects
+
+<img src="screenshots/projects.png" alt="Featured Projects Section" width="100%"/>
+
+### Mobile Responsive Design
+
+<p align="center">
+  <img src="screenshots/mobile.png" alt="Mobile View" width="300"/>
+</p>
+
+---
+
+
 ## ✨ Key Features
 
 - Responsive design across desktop, tablet and mobile
