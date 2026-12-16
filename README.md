@@ -1,59 +1,149 @@
-# VinodhaPortfolio
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.43.
+<h1 align="center">Vinodha V | Personal Portfolio</h1>
 
-## Development server
+<p align="center">
+A modern, responsive portfolio showcasing my skills, projects and professional journey.
+</p>
 
-To start a local development server, run:
+<p align="center">
+<img src="https://img.shields.io/badge/Angular-20-DD0031?style=for-the-badge&logo=angular"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge"/>
+</p>
 
-```bash
-ng serve
-```
+<p align="center">
+<a href="https://vinodhasakthi27-gif.github.io/vinodha-portfolio/">
+<img src="https://img.shields.io/badge/View_Live_Website-800D30?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+</p>
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+---
 
-## Code scaffolding
+## 📖 Project Overview
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+A personal portfolio website built using Angular 20 to showcase my technical skills, professional experience, educational background and software development projects.
 
-```bash
-ng generate component component-name
-```
+The website features a modern matte-black and wine-red theme, responsive layouts and interactive components.
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## ✨ Key Features
 
-```bash
-ng generate --help
-```
+- Responsive design across desktop, tablet and mobile
+- Component-based Angular architecture
+- Interactive navigation
+- Technical skills showcase
+- Experience and education timelines
+- Project filtering and detailed project popups
+- Services showcase
+- Contact form with validation
+- Downloadable resume
+- SEO metadata and custom favicon
 
-## Building
+## 🛠️ Technology Stack
 
-To build the project run:
+| Technology | Purpose |
+|---|---|
+| Angular 20 | Frontend framework |
+| TypeScript | Application logic |
+| HTML5 | Website structure |
+| CSS3 | Styling and responsive design |
+| Lucide Icons | User interface icons |
+| Formspree | Contact form submission |
+| Git | Version control |
+| GitHub | Source code management |
+| GitHub Pages | Website hosting |
 
-```bash
-ng build
-```
+## 📂 Project Structure
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+    vinodha-portfolio/
+    ├── public/
+    │   └── Images/
+    ├── src/
+    │   ├── app/
+    │   │   ├── components/
+    │   │   │   ├── navbar/
+    │   │   │   ├── hero/
+    │   │   │   ├── about/
+    │   │   │   ├── skills/
+    │   │   │   ├── experience/
+    │   │   │   ├── education/
+    │   │   │   ├── projects/
+    │   │   │   ├── services/
+    │   │   │   ├── contact/
+    │   │   │   └── footer/
+    │   │   ├── app.ts
+    │   │   ├── app.html
+    │   │   └── app.css
+    │   ├── index.html
+    │   └── styles.css
+    ├── angular.json
+    ├── package.json
+    └── README.md
 
-## Running unit tests
+## 🚀 Getting Started
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+### Prerequisites
 
-```bash
-ng test
-```
+- Node.js compatible with Angular 20
+- npm
+- Git
 
-## Running end-to-end tests
+### Clone the repository
 
-For end-to-end (e2e) testing, run:
+    git clone https://github.com/vinodhasakthi27-gif/vinodha-portfolio.git
 
-```bash
-ng e2e
-```
+### Navigate to the project directory
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+    cd vinodha-portfolio
 
-## Additional Resources
+### Install dependencies
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+    npm ci
+
+### Run the application
+
+    npx ng serve
+
+Open http://localhost:4200/ in your browser.
+
+## 📦 Production Build
+
+    npx ng build --configuration production
+
+The compiled application will be generated in the dist/ directory.
+
+## 🌐 Deployment
+
+The portfolio is hosted using GitHub Pages.
+
+- main branch — Application source code
+- gh-pages branch — Production build
+
+[Visit the live portfolio](https://vinodhasakthi27-gif.github.io/vinodha-portfolio/)
+
+## 📚 Learning Outcomes
+
+- Angular component-based development
+- Responsive web design
+- TypeScript and application logic
+- Form validation
+- UI/UX design principles
+- Git and GitHub workflows
+- Production builds and website deployment
+
+## 👩‍💻 Author
+
+**Vinodha V**
+
+Software Developer | Program Analyst Trainee at Cognizant
+
+- [Portfolio](https://vinodhasakthi27-gif.github.io/vinodha-portfolio/)
+- [LinkedIn](https://www.linkedin.com/in/vinodhasakthi27)
+- [GitHub](https://github.com/vinodhasakthi27-gif)
+
+---
+
+<p align="center">
+Designed and developed by Vinodha V
+</p>
